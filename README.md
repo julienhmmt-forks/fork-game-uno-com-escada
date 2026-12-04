@@ -1,5 +1,7 @@
 # Uno com escada
 
+> Faz parte da [base de IA do ViktorKav](https://github.com/viktorkav/ia), com prompts, skills e projetos inteiros para usar como ponto de partida.
+
 **Um Fiat Uno Mille EP 1996, com uma escada de alumínio no teto, para pilotar num circuito de corrida, direto no navegador.**
 
 São três versões feitas a partir do mesmo pedido pelo Claude Fable 5.2, pelo Claude Opus 5.5 e pelo GPT-6.2 Astra. Cada versão é um único `index.html`. O código gera o carro, a pista, a mata e o céu, sem depender de assets externos, engine ou biblioteca 3D.
